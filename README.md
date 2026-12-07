@@ -10,7 +10,7 @@
 ![Colab](https://img.shields.io/badge/Google_Colab-Notebook-EA580C?style=for-the-badge&logo=googlecolab&logoColor=white)
 
 **Can a handful of simple, explainable signs tell a spam text from a real one?**<br/>
-We turned 5,169 SMS messages into seven numeric features, tested our hypothesis,<br/>and trained a logistic regression model that classifies new messages with **98.7% accuracy**.
+We turned 5,169 SMS messages into seven numeric features, tested our hypothesis, and trained a logistic regression model that classifies new messages with **98.7% accuracy**.
 
 [About](#about-this-project) · [Method](#method) · [Findings](#key-findings) · [Model](#model-results) · [Run it](#run-it-yourself)
 
@@ -67,11 +67,7 @@ The dataset only contains raw text, so we wrote our own Python functions to turn
 
 Multiple logistic regression with all seven features (statsmodels, pseudo R² = **0.835**), then a scikit-learn model trained on 75% of the data and tested on the remaining 25%.
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**What drives the odds of spam**
+### What drives the odds of spam
 
 | Feature | Odds ratio | p-value |
 |---|---:|---:|
@@ -83,10 +79,7 @@ Multiple logistic regression with all seven features (statsmodels, pseudo R² = 
 | `exclaim` (each) | 1.46× | < 0.001 |
 | `char_len` (each) | 1.00× | 0.188 (n.s.) |
 
-</td>
-<td width="50%" valign="top">
-
-**How well it classifies new messages**
+### How well it classifies new messages
 
 | Metric (test set) | Ham | Spam |
 |---|---:|---:|
@@ -101,9 +94,6 @@ Multiple logistic regression with all seven features (statsmodels, pseudo R² = 
 
 Train accuracy **97.8%** · Test accuracy **98.7%**
 
-</td>
-</tr>
-</table>
 
 > [!TIP]
 > **The surprise:** message length looked like a strong sign in the t-test, but once links, phone numbers and promo words are in the model it stops mattering (p = 0.19). A few yes/no features do most of the work.
