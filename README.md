@@ -25,7 +25,7 @@ We turned 5,169 SMS messages into seven numeric features, tested our hypothesis,
 | **Question** | What characteristics make spam text messages different from legitimate ("ham") messages? |
 | **Data** | [SMS Spam Collection](https://archive.ics.uci.edu/dataset/228/sms+spam+collection) (UCI): 5,572 labelled messages, **5,169** after removing 403 duplicates |
 | **Approach** | Feature engineering, descriptive statistics, a two-sample t-test and multiple logistic regression |
-| **Context** | Team project (Milestone 3), University at Albany |
+| **Author** | Enas Alnaseri, University at Albany (Milestone 3) |
 | **Notebook** | [`notebooks/sms_spam_detection.ipynb`](notebooks/sms_spam_detection.ipynb) |
 
 ## Method
